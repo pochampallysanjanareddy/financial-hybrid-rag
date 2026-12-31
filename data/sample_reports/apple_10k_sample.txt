@@ -1,0 +1,32 @@
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+WASHINGTON, D.C. 20549
+FORM 10-K
+ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+For the fiscal year ended September 30, 2024
+Commission File Number: 001-36743
+
+PART I
+ITEM 1. BUSINESS
+Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories, and sells a variety of related services.
+The Company's fiscal year is the 52- or 53-week period that ends on the last Saturday of September.
+
+Products and Services Overview:
+- iPhone: Net sales for iPhone were $201.18 billion in fiscal 2024, compared to $200.58 billion in fiscal 2023.
+- Mac: Net sales for Mac were $29.98 billion in fiscal 2024, compared to $29.36 billion in fiscal 2023.
+- iPad: Net sales for iPad were $26.69 billion in fiscal 2024, compared to $28.30 billion in fiscal 2023.
+- Wearables, Home and Accessories: Net sales were $37.00 billion in fiscal 2024, compared to $39.85 billion in fiscal 2023.
+- Services: Net sales for Services reached an all-time record of $96.17 billion in fiscal 2024, representing an increase of 12.9% from $85.20 billion in fiscal 2023.
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+Consolidated Net Sales and Operating Margin:
+Total net sales increased 2.0% or $7.72 billion during fiscal 2024 compared to fiscal 2023, reaching $391.04 billion compared to $383.29 billion in fiscal 2023.
+Gross margin was $180.68 billion in fiscal 2024, with a gross margin percentage of 46.2%, up from 44.1% in fiscal 2023.
+Operating income was $123.22 billion in fiscal 2024, representing an operating margin of 31.5%, compared to $114.30 billion and 29.8% in fiscal 2023.
+
+Research and Development (R&D) Expense:
+Research and Development expense was $31.37 billion in fiscal 2024, or 8.0% of total net sales, compared to $29.92 billion or 7.8% of total net sales in fiscal 2023. The increase in R&D expense was primarily driven by headcount-related expenses and investments in artificial intelligence and machine learning infrastructure.
+
+Capital Return Program and Dividends:
+During fiscal 2024, the Company repurchased $95.0 billion of common stock and paid cash dividends and dividend equivalents of $15.1 billion.
+As of September 30, 2024, total cash, cash equivalents, and marketable securities were $156.65 billion, while total debt was $106.63 billion.
+The Company's Board of Directors declared a quarterly cash dividend of $0.25 per share.
